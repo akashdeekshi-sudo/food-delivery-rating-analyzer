@@ -1,0 +1,181 @@
+order_id,restaurant,cuisine,delivery_minutes,food_rating,delivery_rating,comment
+ORD001,Royal Biryani Palace,Biryani,76,5,1,"The biryani tasted amazing and had rich authentic aroma, but delivery took 76 minutes and arrived way past the promised time."
+ORD002,Napoli Brick Oven,Italian,68,5,1,"Absolutely loved the wood-fired pizza flavor and fresh basil, however the delivery delay of over an hour ruined our dinner schedule."
+ORD003,Spice Garden Kitchen,North Indian,54,2,2,
+ORD004,Burger Craft Hub,Fast Food,62,1,2,
+ORD005,Coastal Curry House,South Indian,24,4,5,
+ORD006,Royal Biryani Palace,Biryani,32,2,1,Drink cup had no tamper seal and leaked inside the delivery bag.
+ORD007,Spice Garden Kitchen,North Indian,35,3,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD008,Spice Garden Kitchen,North Indian,53,5,1,Waited over an hour and the order was left unattended at the lobby.
+ORD009,Coastal Curry House,South Indian,26,5,3,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD010,Royal Biryani Palace,Biryani,26,3,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD011,Spice Garden Kitchen,North Indian,33,2,4,The curry was overly salty and lukewarm when it arrived.
+ORD012,Royal Biryani Palace,Biryani,21,5,4,Fast delivery and great taste. Will definitely order again.
+ORD013,Royal Biryani Palace,Biryani,29,5,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD014,Royal Biryani Palace,Biryani,24,1,3,Chicken pieces were tough and lukewarm inside the biryani pot.
+ORD015,Wok & Noodle Express,Chinese,29,3,4,Fast delivery and great taste. Will definitely order again.
+ORD016,Royal Biryani Palace,Biryani,38,3,5,Everything was packed securely and tasted freshly made.
+ORD017,Coastal Curry House,South Indian,26,5,5,Everything was packed securely and tasted freshly made.
+ORD018,Royal Biryani Palace,Biryani,26,2,1,Packaging lacked proper insulation and containers were cracked.
+ORD019,Wok & Noodle Express,Chinese,20,4,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD020,Coastal Curry House,South Indian,30,5,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD021,Wok & Noodle Express,Chinese,42,3,2,Foil wrap was torn and food spilled inside the outer carton.
+ORD022,Napoli Brick Oven,Italian,22,4,3,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD023,Spice Garden Kitchen,North Indian,35,2,3,"Paneer tasted stale and rubbery, definitely not freshly prepared."
+ORD024,Napoli Brick Oven,Italian,32,4,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD025,Royal Biryani Palace,Biryani,39,5,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD026,Spice Garden Kitchen,North Indian,22,2,5,"Paneer tasted stale and rubbery, definitely not freshly prepared."
+ORD027,Burger Craft Hub,Fast Food,34,5,5,Fast delivery and great taste. Will definitely order again.
+ORD028,Royal Biryani Palace,Biryani,24,3,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD029,Burger Craft Hub,Fast Food,33,1,3,"Burger patty was dry and overcooked, fries were limp and cold."
+ORD030,Coastal Curry House,South Indian,20,3,4,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD031,Burger Craft Hub,Fast Food,22,5,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD032,Wok & Noodle Express,Chinese,37,4,4,Everything was packed securely and tasted freshly made.
+ORD033,Royal Biryani Palace,Biryani,45,2,3,Disappointing overall experience.
+ORD034,Napoli Brick Oven,Italian,32,1,5,Garlic bread was rock hard and lasagna arrived lukewarm inside.
+ORD035,Coastal Curry House,South Indian,18,3,5,Everything was packed securely and tasted freshly made.
+ORD036,Spice Garden Kitchen,North Indian,28,3,4,"Warm, flavorful meal with zero leaks or delays."
+ORD037,Coastal Curry House,South Indian,41,5,5,"Warm, flavorful meal with zero leaks or delays."
+ORD038,Coastal Curry House,South Indian,31,4,3,Good value for the portion size and super punctual delivery.
+ORD039,Wok & Noodle Express,Chinese,32,5,3,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD040,Spice Garden Kitchen,North Indian,28,5,3,Everything was packed securely and tasted freshly made.
+ORD041,Coastal Curry House,South Indian,22,4,4,Everything was packed securely and tasted freshly made.
+ORD042,Spice Garden Kitchen,North Indian,35,3,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD043,Spice Garden Kitchen,North Indian,25,3,4,Everything was packed securely and tasted freshly made.
+ORD044,Napoli Brick Oven,Italian,23,4,5,Fast delivery and great taste. Will definitely order again.
+ORD045,Napoli Brick Oven,Italian,48,4,2,Cardboard box was crushed flat and the meal was squished inside.
+ORD046,Coastal Curry House,South Indian,43,1,4,Cutlery and extra sauce packets requested in notes were missing.
+ORD047,Spice Garden Kitchen,North Indian,85,3,1,Took over an hour to reach even though the restaurant is nearby.
+ORD048,Coastal Curry House,South Indian,29,1,3,Uttapam was undercooked in the center and overly greasy.
+ORD049,Coastal Curry House,South Indian,19,5,4,Well-balanced spices and crisp packaging kept everything intact.
+ORD050,Wok & Noodle Express,Chinese,32,3,2,Cardboard box was crushed flat and the meal was squished inside.
+ORD051,Royal Biryani Palace,Biryani,32,4,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD052,Spice Garden Kitchen,North Indian,36,5,3,Everything was packed securely and tasted freshly made.
+ORD053,Burger Craft Hub,Fast Food,53,1,2,Cutlery and extra sauce packets requested in notes were missing.
+ORD054,Wok & Noodle Express,Chinese,29,1,5,Not worth the cost at all—very small serving for the price.
+ORD055,Wok & Noodle Express,Chinese,21,5,3,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD056,Spice Garden Kitchen,North Indian,22,4,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD057,Coastal Curry House,South Indian,26,4,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD058,Spice Garden Kitchen,North Indian,26,3,4,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD059,Royal Biryani Palace,Biryani,23,5,5,Good value for the portion size and super punctual delivery.
+ORD060,Burger Craft Hub,Fast Food,26,2,3,Crispy chicken strips were soggy and tasted stale.
+ORD061,Burger Craft Hub,Fast Food,31,3,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD062,Wok & Noodle Express,Chinese,25,1,5,Noodles were drenched in oil and way too spicy despite mild request.
+ORD063,Burger Craft Hub,Fast Food,25,5,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD064,Napoli Brick Oven,Italian,35,3,1,Soup cup was poorly sealed and spilled across the other items.
+ORD065,Coastal Curry House,South Indian,21,4,3,"Warm, flavorful meal with zero leaks or delays."
+ORD066,Coastal Curry House,South Indian,31,2,3,Way too expensive for a basic meal box after extra fees.
+ORD067,Spice Garden Kitchen,North Indian,30,4,5,Fast delivery and great taste. Will definitely order again.
+ORD068,Wok & Noodle Express,Chinese,30,5,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD069,Spice Garden Kitchen,North Indian,30,2,2,One side dish was completely missing from the delivered order.
+ORD070,Burger Craft Hub,Fast Food,41,5,4,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD071,Napoli Brick Oven,Italian,24,4,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD072,Burger Craft Hub,Fast Food,35,5,5,Everything was packed securely and tasted freshly made.
+ORD073,Wok & Noodle Express,Chinese,39,5,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD074,Royal Biryani Palace,Biryani,34,4,4,Good value for the portion size and super punctual delivery.
+ORD075,Royal Biryani Palace,Biryani,35,2,4,Biryani arrived overly oily with barely any masala or raita.
+ORD076,Royal Biryani Palace,Biryani,37,5,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD077,Wok & Noodle Express,Chinese,72,4,1,Late by almost 45 minutes; missed our lunch break waiting for it.
+ORD078,Royal Biryani Palace,Biryani,62,5,1,Unacceptably long wait time of more than 70 minutes on a weekday.
+ORD079,Burger Craft Hub,Fast Food,37,4,5,Everything was packed securely and tasted freshly made.
+ORD080,Royal Biryani Palace,Biryani,24,1,3,Way too expensive for a basic meal box after extra fees.
+ORD081,Napoli Brick Oven,Italian,42,3,4,Everything was packed securely and tasted freshly made.
+ORD082,Royal Biryani Palace,Biryani,33,4,3,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD083,Spice Garden Kitchen,North Indian,25,3,5,"Warm, flavorful meal with zero leaks or delays."
+ORD084,Spice Garden Kitchen,North Indian,21,4,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD085,Napoli Brick Oven,Italian,41,5,4,"Warm, flavorful meal with zero leaks or delays."
+ORD086,Coastal Curry House,South Indian,33,4,5,Fast delivery and great taste. Will definitely order again.
+ORD087,Burger Craft Hub,Fast Food,25,4,3,Fast delivery and great taste. Will definitely order again.
+ORD088,Coastal Curry House,South Indian,57,3,1,Delivery was delayed by 35 minutes and arrived at the wrong gate.
+ORD089,Napoli Brick Oven,Italian,40,4,4,Well-balanced spices and crisp packaging kept everything intact.
+ORD090,Burger Craft Hub,Fast Food,19,4,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD091,Burger Craft Hub,Fast Food,18,5,4,Good value for the portion size and super punctual delivery.
+ORD092,Napoli Brick Oven,Italian,41,4,5,Everything was packed securely and tasted freshly made.
+ORD093,Napoli Brick Oven,Italian,53,4,1,Waited over an hour and the order was left unattended at the lobby.
+ORD094,Royal Biryani Palace,Biryani,60,5,2,Order arrived 40 minutes past the estimated time without any update.
+ORD095,Napoli Brick Oven,Italian,39,3,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD096,Napoli Brick Oven,Italian,32,1,4,Pizza crust was burnt along the edges and toppings were sparse.
+ORD097,Wok & Noodle Express,Chinese,30,4,5,Good value for the portion size and super punctual delivery.
+ORD098,Wok & Noodle Express,Chinese,33,3,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD099,Coastal Curry House,South Indian,42,5,3,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD100,Coastal Curry House,South Indian,26,1,3,"Idlis were hard and cold, and sambar tasted watered down."
+ORD101,Royal Biryani Palace,Biryani,39,2,3,Received a vegetarian wrap instead of the grilled dish I ordered.
+ORD102,Burger Craft Hub,Fast Food,41,5,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD103,Wok & Noodle Express,Chinese,31,2,5,Noodles were drenched in oil and way too spicy despite mild request.
+ORD104,Napoli Brick Oven,Italian,24,3,5,Everything was packed securely and tasted freshly made.
+ORD105,Spice Garden Kitchen,North Indian,27,5,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD106,Burger Craft Hub,Fast Food,29,4,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD107,Burger Craft Hub,Fast Food,18,5,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD108,Napoli Brick Oven,Italian,38,5,4,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD109,Napoli Brick Oven,Italian,69,5,2,Late by almost 45 minutes; missed our lunch break waiting for it.
+ORD110,Napoli Brick Oven,Italian,41,5,4,Everything was packed securely and tasted freshly made.
+ORD111,Spice Garden Kitchen,North Indian,81,5,2,Waited over an hour and the order was left unattended at the lobby.
+ORD112,Wok & Noodle Express,Chinese,25,2,3,Paid a premium price but received barely half a bowl of noodles.
+ORD113,Wok & Noodle Express,Chinese,28,1,5,Way too expensive for a basic meal box after extra fees.
+ORD114,Spice Garden Kitchen,North Indian,67,5,1,Late by almost 45 minutes; missed our lunch break waiting for it.
+ORD115,Napoli Brick Oven,Italian,20,4,4,Everything was packed securely and tasted freshly made.
+ORD116,Wok & Noodle Express,Chinese,29,4,5,Good value for the portion size and super punctual delivery.
+ORD117,Royal Biryani Palace,Biryani,29,5,4,Fast delivery and great taste. Will definitely order again.
+ORD118,Coastal Curry House,South Indian,25,2,5,Uttapam was undercooked in the center and overly greasy.
+ORD119,Coastal Curry House,South Indian,33,4,2,Gravy container lid popped open and leaked all over the bag.
+ORD120,Coastal Curry House,South Indian,71,3,2,Very slow delivery; food sat in transit for way too long.
+ORD121,Wok & Noodle Express,Chinese,31,2,3,Manchurian balls were soggy and tasted reheated from an older batch.
+ORD122,Napoli Brick Oven,Italian,31,1,4,Pizza crust was burnt along the edges and toppings were sparse.
+ORD123,Wok & Noodle Express,Chinese,37,1,3,Noodles were drenched in oil and way too spicy despite mild request.
+ORD124,Napoli Brick Oven,Italian,26,2,1,Packaging lacked proper insulation and containers were cracked.
+ORD125,Burger Craft Hub,Fast Food,20,5,3,Good value for the portion size and super punctual delivery.
+ORD126,Burger Craft Hub,Fast Food,37,4,5,"Warm, flavorful meal with zero leaks or delays."
+ORD127,Napoli Brick Oven,Italian,79,4,2,Order arrived 40 minutes past the estimated time without any update.
+ORD128,Burger Craft Hub,Fast Food,21,5,4,Everything was packed securely and tasted freshly made.
+ORD129,Wok & Noodle Express,Chinese,23,4,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD130,Spice Garden Kitchen,North Indian,40,5,4,Everything was packed securely and tasted freshly made.
+ORD131,Wok & Noodle Express,Chinese,40,5,3,Everything was packed securely and tasted freshly made.
+ORD132,Wok & Noodle Express,Chinese,38,5,5,Everything was packed securely and tasted freshly made.
+ORD133,Napoli Brick Oven,Italian,26,1,3,Pasta was completely undercooked and the sauce tasted bland.
+ORD134,Spice Garden Kitchen,North Indian,70,4,1,Late by almost 45 minutes; missed our lunch break waiting for it.
+ORD135,Royal Biryani Palace,Biryani,69,5,2,Late by almost 45 minutes; missed our lunch break waiting for it.
+ORD136,Napoli Brick Oven,Italian,35,2,4,Garlic bread was rock hard and lasagna arrived lukewarm inside.
+ORD137,Wok & Noodle Express,Chinese,40,2,3,Manchurian balls were soggy and tasted reheated from an older batch.
+ORD138,Wok & Noodle Express,Chinese,42,5,4,"Warm, flavorful meal with zero leaks or delays."
+ORD139,Wok & Noodle Express,Chinese,83,3,1,Food reached nearly cold solely because of the huge delivery delay.
+ORD140,Napoli Brick Oven,Italian,30,3,2,Drink cup had no tamper seal and leaked inside the delivery bag.
+ORD141,Napoli Brick Oven,Italian,51,1,3,One side dish was completely missing from the delivered order.
+ORD142,Wok & Noodle Express,Chinese,34,2,3,Manchurian balls were soggy and tasted reheated from an older batch.
+ORD143,Burger Craft Hub,Fast Food,19,4,4,"Warm, flavorful meal with zero leaks or delays."
+ORD144,Royal Biryani Palace,Biryani,19,4,5,Fast delivery and great taste. Will definitely order again.
+ORD145,Napoli Brick Oven,Italian,33,3,5,Everything was packed securely and tasted freshly made.
+ORD146,Royal Biryani Palace,Biryani,78,3,1,Took over an hour to reach even though the restaurant is nearby.
+ORD147,Napoli Brick Oven,Italian,38,5,4,Fast delivery and great taste. Will definitely order again.
+ORD148,Burger Craft Hub,Fast Food,31,5,5,Everything was packed securely and tasted freshly made.
+ORD149,Napoli Brick Oven,Italian,30,4,5,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD150,Spice Garden Kitchen,North Indian,38,3,2,Packaging lacked proper insulation and containers were cracked.
+ORD151,Spice Garden Kitchen,North Indian,40,2,5,"Paneer tasted stale and rubbery, definitely not freshly prepared."
+ORD152,Coastal Curry House,South Indian,33,4,5,Good value for the portion size and super punctual delivery.
+ORD153,Napoli Brick Oven,Italian,24,5,4,Good value for the portion size and super punctual delivery.
+ORD154,Coastal Curry House,South Indian,31,3,5,Good value for the portion size and super punctual delivery.
+ORD155,Napoli Brick Oven,Italian,38,5,4,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD156,Coastal Curry House,South Indian,36,4,3,"Warm, flavorful meal with zero leaks or delays."
+ORD157,Spice Garden Kitchen,North Indian,32,3,3,"Decent meal overall, nothing special but delivered fine."
+ORD158,Royal Biryani Palace,Biryani,20,4,5,Well-balanced spices and crisp packaging kept everything intact.
+ORD159,Burger Craft Hub,Fast Food,38,3,4,Good value for the portion size and super punctual delivery.
+ORD160,Wok & Noodle Express,Chinese,42,4,5,"Delicious food, neat spill-proof packaging, and quick delivery."
+ORD161,Coastal Curry House,South Indian,27,5,5,Good value for the portion size and super punctual delivery.
+ORD162,Spice Garden Kitchen,North Indian,40,5,4,Fast delivery and great taste. Will definitely order again.
+ORD163,Spice Garden Kitchen,North Indian,34,3,2,Paper bag tore from the bottom because of condensation and leaks.
+ORD164,Coastal Curry House,South Indian,63,3,1,Took over an hour to reach even though the restaurant is nearby.
+ORD165,Burger Craft Hub,Fast Food,37,5,4,Generous portions and authentic flavors. Arrived ahead of schedule.
+ORD166,Coastal Curry House,South Indian,26,4,5,"Warm, flavorful meal with zero leaks or delays."
+ORD167,Wok & Noodle Express,Chinese,23,3,5,Fast delivery and great taste. Will definitely order again.
+ORD168,Royal Biryani Palace,Biryani,40,4,5,Everything was packed securely and tasted freshly made.
+ORD169,Napoli Brick Oven,Italian,21,4,5,Fast delivery and great taste. Will definitely order again.
+ORD170,Royal Biryani Palace,Biryani,46,2,3,One side dish was completely missing from the delivered order.
+ORD171,Burger Craft Hub,Fast Food,42,5,3,"Warm, flavorful meal with zero leaks or delays."
+ORD172,Wok & Noodle Express,Chinese,25,5,4,Everything was packed securely and tasted freshly made.
+ORD173,Burger Craft Hub,Fast Food,49,4,1,Drink cup had no tamper seal and leaked inside the delivery bag.
+ORD174,Spice Garden Kitchen,North Indian,38,3,5,"Piping hot, fresh, and delivered right on time. Great experience!"
+ORD175,Burger Craft Hub,Fast Food,22,3,4,Good value for the portion size and super punctual delivery.
+ORD176,Coastal Curry House,South Indian,36,4,2,Packaging lacked proper insulation and containers were cracked.
+ORD177,Coastal Curry House,South Indian,35,2,5,Paid a premium price but received barely half a bowl of noodles.
+ORD178,Spice Garden Kitchen,North Indian,20,3,5,Good value for the portion size and super punctual delivery.
+ORD179,Burger Craft Hub,Fast Food,30,3,5,"Warm, flavorful meal with zero leaks or delays."
+ORD180,Wok & Noodle Express,Chinese,39,4,4,Well-balanced spices and crisp packaging kept everything intact.

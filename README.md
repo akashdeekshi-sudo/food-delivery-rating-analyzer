@@ -67,4 +67,4 @@ python generate_data.py
 python -m streamlit run app.py
 ```
 
-- **Live App Link:** `[Pending Streamlit Community Cloud deployment — paste your https://<app-name>.streamlit.app URL here after deploying with GROQ_API_KEY in App Secrets]`
+- **Live App Link:** `https://food-delivery-rating-analyzer-s8ugrtsivcukappt464kbeh.streamlit.app/`
